@@ -1,0 +1,186 @@
+/* .home-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* --- Image Carousel --- */
+.image-carousel {
+  display: flex;
+  overflow-x: hidden; /* hide scrollbar */
+  gap: 10px;
+  margin: 30px 0;
+}
+.carousel-slide {
+  flex: 0 0 100%;
+  position: relative;
+}
+.carousel-slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.slide-caption {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* --- Testimonials --- */
+.testimonials {
+  margin: 50px 0;
+}
+.card-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px 0;
+  scroll-snap-type: x mandatory;
+}
+.testimonial-card {
+  flex: 0 0 300px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  padding: 15px;
+  scroll-snap-align: start;
+}
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* --- Video Slider --- */
+.videos {
+  margin: 50px 0;
+}
+.video-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px 0;
+}
+.video-card iframe {
+  border-radius: 10px;
+} */
+/* --- General --- */
+.home-new-container {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+  background: linear-gradient(90deg, #1a1a1a, #333333);
+  color: white;
+  padding: 80px 20px;
+  animation: fadeIn 2s ease-in;
+}
+.hero-section h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+.hero-section p {
+  font-size: 1.2em;
+}
+
+/* --- Highlight Section --- */
+.highlight-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 50px 0;
+}
+.highlight-card {
+  background: #f4f4f4;
+  padding: 25px;
+  border-radius: 12px;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.highlight-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* --- Animated Image Carousel --- */
+.animated-carousel {
+  position: relative;
+  height: 400px;
+  margin: 50px 0;
+  overflow: hidden;
+  border-radius: 15px;
+}
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+.slide.active {
+  opacity: 1;
+}
+
+/* --- Testimonial Cards --- */
+.testimonials-new {
+  margin: 50px 0;
+}
+.testimonial-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+}
+.testimonial-card-new {
+  flex: 0 0 250px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.testimonial-card-new:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.testimonial-card-new img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* --- Video Section --- */
+.videos-new {
+  margin: 50px 0;
+}
+.video-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+}
+.video-scroll iframe {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.video-scroll iframe:hover {
+  transform: scale(1.05);
+}
+
+/* --- Animations --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
