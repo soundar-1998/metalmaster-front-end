@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",  // 👈 backend la run aagura port ku match aaganum
+  baseURL: "https://metalmaster-back-end.onrender.com/api",  // 👈 backend la run aagura port ku match aaganum
 });
 
 // Automatically add token if exists
